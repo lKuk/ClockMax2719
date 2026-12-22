@@ -1,6 +1,12 @@
 # ClockMax2719
 
+![Часы ClockMax2719 в корпусе, на дисплее 12:34](docs/clock-in-case.png)
+
 Часы на классическом **Arduino Nano (ATmega328P, 5 В)** с четырьмя LED-матрицами **MAX7219**, часами реального времени DS1307 и датчиком температуры и влажности SHT21. Панель 32 × 8 по очереди показывает время, дату, день недели и показания датчика.
+
+## Корпус
+
+3D-модель корпуса в формате SketchUp находится в каталоге `body`. [Открыть файл body.skp](body/body.skp).
 
 ## Дисплей
 
@@ -97,5 +103,5 @@
 
 Откройте локальный файл `ClockMax2719.sln` в Visual Studio. В обозревателе решений доступны скетч, README и изображения. Для сборки и загрузки используется Arduino IDE.
 
-В Visual Studio выберите **Git → Create Git Repository**, укажите папку `ClockMax2719` и создайте репозиторий на GitHub. В коммит войдут скетч, README, папка `docs` и `.gitignore`. Шаблон `*.sln` исключает решение из Git. [Создание репозитория в Visual Studio](https://learn.microsoft.com/en-us/visualstudio/version-control/git-create-repository?view=visualstudio)
+В Visual Studio выберите **Git → Create Git Repository**, укажите папку `ClockMax2719` и создайте репозиторий на GitHub. В коммит войдут скетч, README, папки `docs` и `body`, а также `.gitignore`. Шаблон `*.sln` исключает решение из Git. [Создание репозитория в Visual Studio](https://learn.microsoft.com/en-us/visualstudio/version-control/git-create-repository?view=visualstudio)
 
